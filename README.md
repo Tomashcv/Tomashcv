@@ -8,6 +8,14 @@ validation to modelling, experimentation and reproducible evaluation.
 
 ## Selected Projects
 
+### RSNA Knee 2026 - Multimodal MRI Abnormality Detection
+End-to-end medical-imaging research pipeline for 4,407 knee MRI studies
+and 12 diagnostic targets, including DICOM geometry, malformed-image
+handling, GPU-accelerated preprocessing and deterministic study-level
+representations.
+
+Private competition project; public technical showcase in preparation.
+
 ### Nasdaq Futures Data & Research Platform
 Reproducible acquisition, canonicalization and quantitative research
 pipeline for 12.3M+ NQ/MNQ futures records.
@@ -25,12 +33,8 @@ using multidimensional official economic datasets.
 Leakage-aware quantitative research and deterministic paper-execution
 infrastructure involving broker APIs, durable state and automated testing.
 
-### Sports Machine Learning
-Predictive modelling and temporal-validation research across multiple sports.
-
 ### Pulse
 Full-stack project using TypeScript, SQL and Supabase.
-
 ## Technologies
 
 Python · pandas · NumPy · SQL · Machine Learning · XGBoost · PyArrow · Parquet  
