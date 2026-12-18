@@ -44,6 +44,5 @@ Git · Linux · Testing · REST APIs · Java · C · C++ · TypeScript
 
 BSc in Informatics and Computing Engineering @ FEUP  
 Porto, Portugal  
-Seeking a 2026/27 curricular internship
 
 LinkedIn: linkedin.com/in/tomas-vitorino
